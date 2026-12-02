@@ -1,10 +1,51 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-11-28T15:37:36.888Z
+   Atualizado em: 2026-12-02T09:31:30.219Z
    Veículos: 31
    ============================================================ */
 window.CARS_SYNC = [
+ {
+  "id": 456070,
+  "name": "Volkswagen FOX 1.0 MI 8V",
+  "brand": "volkswagen",
+  "brandLabel": "Volkswagen",
+  "year": 2014,
+  "yearLabel": "2013/2014",
+  "km": "129.737",
+  "kmNum": 129737,
+  "showKm": true,
+  "price": 43900,
+  "priceLabel": "",
+  "showPrice": true,
+  "body": "Hatch",
+  "transmission": "Manual",
+  "fuel": "Flex",
+  "color": "Vermelha",
+  "doors": 4,
+  "optionals": [
+   "Ar Condicionado",
+   "Direção Hidráulica",
+   "Travas Elétricas",
+   "Vidros Elétricos"
+  ],
+  "destaque": false,
+  "aceitaTroca": true,
+  "fotos": [
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456070-volkswagen-fox-20261201153558066569.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456070-volkswagen-fox-20261201153558888781.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456070-volkswagen-fox-20261201153559224437.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456070-volkswagen-fox-20261201153559466301.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456070-volkswagen-fox-20261201153559707601.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456070-volkswagen-fox-20261201153559968842.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456070-volkswagen-fox-20261201153600260433.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456070-volkswagen-fox-20261201153600513514.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456070-volkswagen-fox-20261201153600766222.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456070-volkswagen-fox-20261201153601492734.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456070-volkswagen-fox-20261201153602144164.webp"
+  ],
+  "descricao": "O Volkswagen FOX 1.0 MI 8V 2014 é um Hatch manual na cor vermelha, com motor flex e 129.737 km rodados. Vem com ar condicionado, direção hidráulica, travas elétricas, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
+ },
  {
   "id": 420762,
   "name": "Chevrolet Onix 1.0 Turbo LTZ",
@@ -892,48 +933,6 @@ window.CARS_SYNC = [
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448354-chevrolet-silverado-20261003102528048729.webp"
   ],
   "descricao": "O Chevrolet Silverado 4.2 Conquest 4X2 CS 18V Turbo Intercooler 2000 é um Picape manual na cor vermelha, com motor diesel e 330.000 km rodados. Vem com alarme, ar condicionado, direção hidráulica, travas elétricas, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
- },
- {
-  "id": 447583,
-  "name": "Chevrolet Onix 1.0 Mpfi JOY 8V",
-  "brand": "chevrolet",
-  "brandLabel": "Chevrolet",
-  "year": 2020,
-  "yearLabel": "2020",
-  "km": "96.866",
-  "kmNum": 96866,
-  "showKm": true,
-  "price": 58900,
-  "priceLabel": "",
-  "showPrice": true,
-  "body": "Hatch",
-  "transmission": "Manual",
-  "fuel": "Flex",
-  "color": "Cinza",
-  "doors": 4,
-  "optionals": [
-   "Ar Condicionado",
-   "Direção Hidráulica",
-   "Kit Multimídia",
-   "Travas Elétricas",
-   "Vidros Elétricos"
-  ],
-  "destaque": false,
-  "aceitaTroca": true,
-  "fotos": [
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/447583-chevrolet-onix-20260929152142939800.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/447583-chevrolet-onix-20260929152143969511.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/447583-chevrolet-onix-20260929152144309108.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/447583-chevrolet-onix-20260929152144556349.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/447583-chevrolet-onix-20260929152144797123.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/447583-chevrolet-onix-20260929152145110773.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/447583-chevrolet-onix-20260929152145346833.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/447583-chevrolet-onix-20260929152145605888.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/447583-chevrolet-onix-20260929152145857128.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/447583-chevrolet-onix-20260929152146361571.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/447583-chevrolet-onix-20260929152146700241.webp"
-  ],
-  "descricao": "O Chevrolet Onix 1.0 Mpfi JOY 8V 2020 é um Hatch manual na cor cinza, com motor flex e 96.866 km rodados. Vem com ar condicionado, direção hidráulica, kit multimídia, travas elétricas, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  },
  {
   "id": 447569,
