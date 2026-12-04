@@ -1,10 +1,51 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-02T09:31:30.219Z
-   Veículos: 31
+   Atualizado em: 2026-12-04T23:29:15.059Z
+   Veículos: 32
    ============================================================ */
 window.CARS_SYNC = [
+ {
+  "id": 456605,
+  "name": "Fiat Mobi 1.0 EVO Like.",
+  "brand": "fiat",
+  "brandLabel": "Fiat",
+  "year": 2019,
+  "yearLabel": "2019",
+  "km": "86.415",
+  "kmNum": 86415,
+  "showKm": true,
+  "price": 48900,
+  "priceLabel": "",
+  "showPrice": true,
+  "body": "Hatch",
+  "transmission": "Manual",
+  "fuel": "Flex",
+  "color": "Vermelha",
+  "doors": 4,
+  "optionals": [
+   "Ar Condicionado",
+   "Direção Hidráulica",
+   "Travas Elétricas",
+   "Vidros Elétricos"
+  ],
+  "destaque": false,
+  "aceitaTroca": true,
+  "fotos": [
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456605-fiat-mobi-20261204175738130311.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456605-fiat-mobi-20261204175738877064.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456605-fiat-mobi-20261204175739323979.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456605-fiat-mobi-20261204175739556136.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/456605-fiat-mobi-20261204175739799505.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/456605-fiat-mobi-20261204175740042885.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/456605-fiat-mobi-20261204175740304724.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/456605-fiat-mobi-20261204175740566132.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/456605-fiat-mobi-20261204175740802926.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/456605-fiat-mobi-20261204175741036319.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/456605-fiat-mobi-20261204175741269047.jpeg"
+  ],
+  "descricao": "O Fiat Mobi 1.0 EVO Like. 2019 é um Hatch manual na cor vermelha, com motor flex e 86.415 km rodados. Vem com ar condicionado, direção hidráulica, travas elétricas, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
+ },
  {
   "id": 456070,
   "name": "Volkswagen FOX 1.0 MI 8V",
