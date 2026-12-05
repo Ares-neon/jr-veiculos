@@ -32,6 +32,7 @@ const NUNCA_PUBLICAR = ['license_plate', 'chassi'];
    isso não for possível na hora. */
 const OCULTAR_DO_SITE = new Set([
   448359, // Fiat Toro 2.4 16V Multiair Volcano 2019 — retirado a pedido em 28/11/2026
+  451808, // Chevrolet Cobalt 1.4 SFI LTZ 8V 2012 — retirado a pedido em 05/12/2026
 ]);
 
 /* ---------------- utilidades ---------------- */
