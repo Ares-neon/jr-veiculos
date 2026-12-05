@@ -1,8 +1,8 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-04T23:29:15.059Z
-   Veículos: 32
+   Atualizado em: 2026-12-05T00:49:05.743Z
+   Veículos: 31
    ============================================================ */
 window.CARS_SYNC = [
  {
@@ -36,13 +36,13 @@ window.CARS_SYNC = [
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456605-fiat-mobi-20261204175738877064.webp",
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456605-fiat-mobi-20261204175739323979.webp",
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456605-fiat-mobi-20261204175739556136.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/456605-fiat-mobi-20261204175739799505.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/456605-fiat-mobi-20261204175740042885.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/456605-fiat-mobi-20261204175740304724.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/456605-fiat-mobi-20261204175740566132.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/456605-fiat-mobi-20261204175740802926.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/456605-fiat-mobi-20261204175741036319.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/456605-fiat-mobi-20261204175741269047.jpeg"
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456605-fiat-mobi-20261204175739799505.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456605-fiat-mobi-20261204175740042885.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456605-fiat-mobi-20261204175740304724.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456605-fiat-mobi-20261204175740566132.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456605-fiat-mobi-20261204175740802926.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456605-fiat-mobi-20261204175741036319.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456605-fiat-mobi-20261204175741269047.webp"
   ],
   "descricao": "O Fiat Mobi 1.0 EVO Like. 2019 é um Hatch manual na cor vermelha, com motor flex e 86.415 km rodados. Vem com ar condicionado, direção hidráulica, travas elétricas, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  },
@@ -548,49 +548,6 @@ window.CARS_SYNC = [
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/452270-honda-city-20261104111117968360.webp"
   ],
   "descricao": "O Honda City 1.5 I-Vtec EXL 2026 é um Sedan automático na cor preta, com motor flex e 23.493 km rodados. Vem com ar condicionado, bancos de couro, direção hidráulica, kit multimídia, rodas de liga leve, start-stop e mais. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
- },
- {
-  "id": 451808,
-  "name": "Chevrolet Cobalt 1.4 SFI LTZ 8V",
-  "brand": "chevrolet",
-  "brandLabel": "Chevrolet",
-  "year": 2012,
-  "yearLabel": "2012",
-  "km": "161.745",
-  "kmNum": 161745,
-  "showKm": true,
-  "price": 46900,
-  "priceLabel": "",
-  "showPrice": true,
-  "body": "Sedan",
-  "transmission": "Manual",
-  "fuel": "Flex",
-  "color": "Azul",
-  "doors": 4,
-  "optionals": [
-   "Ar Condicionado",
-   "Direção Hidráulica",
-   "Kit Multimídia",
-   "Rodas De Liga Leve",
-   "Travas Elétricas",
-   "Vidros Elétricos"
-  ],
-  "destaque": false,
-  "aceitaTroca": true,
-  "fotos": [
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451808-chevrolet-cobalt-20261030112023683288.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451808-chevrolet-cobalt-20261030112024219037.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451808-chevrolet-cobalt-20261030112025481627.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451808-chevrolet-cobalt-20261030112025918511.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451808-chevrolet-cobalt-20261030112026161594.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451808-chevrolet-cobalt-20261030112026399677.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451808-chevrolet-cobalt-20261030112027057968.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451808-chevrolet-cobalt-20261030112027406766.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451808-chevrolet-cobalt-20261030112027655981.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451808-chevrolet-cobalt-20261030112027903969.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451808-chevrolet-cobalt-20261030112028145690.webp"
-  ],
-  "descricao": "O Chevrolet Cobalt 1.4 SFI LTZ 8V 2012 é um Sedan manual na cor azul, com motor flex e 161.745 km rodados. Vem com ar condicionado, direção hidráulica, kit multimídia, rodas de liga leve, travas elétricas, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  },
  {
   "id": 451162,
