@@ -1,10 +1,51 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-05T00:49:05.743Z
-   Veículos: 31
+   Atualizado em: 2026-12-07T23:45:48.096Z
+   Veículos: 30
    ============================================================ */
 window.CARS_SYNC = [
+ {
+  "id": 456843,
+  "name": "Chevrolet Corsa 1.4 Mpfi Maxx 8V",
+  "brand": "chevrolet",
+  "brandLabel": "Chevrolet",
+  "year": 2011,
+  "yearLabel": "2011",
+  "km": "115.642",
+  "kmNum": 115642,
+  "showKm": true,
+  "price": 37900,
+  "priceLabel": "",
+  "showPrice": true,
+  "body": "Hatch",
+  "transmission": "Manual",
+  "fuel": "Flex",
+  "color": "Cinza",
+  "doors": 4,
+  "optionals": [
+   "Ar Condicionado",
+   "Direção Hidráulica",
+   "Rádio",
+   "Vidros Elétricos"
+  ],
+  "destaque": false,
+  "aceitaTroca": true,
+  "fotos": [
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456843-chevrolet-corsa-20261207181640179002.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456843-chevrolet-corsa-20261207181640956588.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181641285963.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181641535431.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181641770581.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181642017053.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181642276591.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181642527486.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181642777477.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181643016319.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181643339076.jpeg"
+  ],
+  "descricao": "O Chevrolet Corsa 1.4 Mpfi Maxx 8V 2011 é um Hatch manual na cor cinza, com motor flex e 115.642 km rodados. Vem com ar condicionado, direção hidráulica, rádio, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
+ },
  {
   "id": 456605,
   "name": "Fiat Mobi 1.0 EVO Like.",
@@ -849,50 +890,6 @@ window.CARS_SYNC = [
   "descricao": "O Fiat Mobi 1.0 EVO Like. 2025 é um Hatch manual na cor branca, com motor flex e 41.556 km rodados. Vem com ar condicionado, direção hidráulica, travas elétricas, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  },
  {
-  "id": 448361,
-  "name": "Volkswagen Voyage 1.6 MI City 8V",
-  "brand": "volkswagen",
-  "brandLabel": "Volkswagen",
-  "year": 2015,
-  "yearLabel": "2014/2015",
-  "km": "154.287",
-  "kmNum": 154287,
-  "showKm": true,
-  "price": 43900,
-  "priceLabel": "",
-  "showPrice": true,
-  "body": "Sedan",
-  "transmission": "Manual",
-  "fuel": "Flex",
-  "color": "Prata",
-  "doors": 4,
-  "optionals": [
-   "Ar Condicionado",
-   "Computador De Bordo",
-   "Direção Hidráulica",
-   "Travas Elétricas",
-   "Vidros Elétricos",
-   "Volante Com Multi Funções"
-  ],
-  "destaque": false,
-  "aceitaTroca": true,
-  "fotos": [
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448361-volkswagen-voyage-20261003105517255794.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448361-volkswagen-voyage-20261003105517778579.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448361-volkswagen-voyage-20261003105518019946.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448361-volkswagen-voyage-20261003105518258184.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448361-volkswagen-voyage-20261003105518508513.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448361-volkswagen-voyage-20261003105518748966.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448361-volkswagen-voyage-20261003105518994634.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448361-volkswagen-voyage-20261003105519224885.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448361-volkswagen-voyage-20261003105519457004.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448361-volkswagen-voyage-20261003105519694902.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448361-volkswagen-voyage-20261003105519938879.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448361-volkswagen-voyage-20261003105520174478.webp"
-  ],
-  "descricao": "O Volkswagen Voyage 1.6 MI City 8V 2015 é um Sedan manual na cor prata, com motor flex e 154.287 km rodados. Vem com ar condicionado, computador de bordo, direção hidráulica, travas elétricas, vidros elétricos, volante com multi funções. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
- },
- {
   "id": 448354,
   "name": "Chevrolet Silverado 4.2 Conquest 4X2 CS 18V Turbo Intercooler",
   "brand": "chevrolet",
@@ -1138,47 +1135,6 @@ window.CARS_SYNC = [
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/439513-fiat-cronos-20260803182842346430.webp"
   ],
   "descricao": "O Fiat Cronos 1.0 Firefly Drive 2025 é um Sedan manual na cor preta, com motor flex e 54.664 km rodados. Vem com ar condicionado, direção hidráulica, kit multimídia, travas elétricas, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
- },
- {
-  "id": 438863,
-  "name": "Hyundai HB20 1.0 12V Sense",
-  "brand": "hyundai",
-  "brandLabel": "Hyundai",
-  "year": 2023,
-  "yearLabel": "2022/2023",
-  "km": "54.875",
-  "kmNum": 54875,
-  "showKm": true,
-  "price": 61900,
-  "priceLabel": "",
-  "showPrice": true,
-  "body": "Hatch",
-  "transmission": "Manual",
-  "fuel": "Flex",
-  "color": "Prata",
-  "doors": 4,
-  "optionals": [
-   "Ar Condicionado",
-   "Bancos De Couro",
-   "Direção Elétrica",
-   "Travas Elétricas",
-   "Trio Elétrico",
-   "Volante Com Multi Funções"
-  ],
-  "destaque": false,
-  "aceitaTroca": true,
-  "fotos": [
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438863-hyundai-hb20-20260729185610478101.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438863-hyundai-hb20-20260729185611200253.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438863-hyundai-hb20-20260729185611536466.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438863-hyundai-hb20-20260729185611773431.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438863-hyundai-hb20-20260729185612013327.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438863-hyundai-hb20-20260729185612242270.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438863-hyundai-hb20-20260729185612490340.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438863-hyundai-hb20-20260729185612747910.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438863-hyundai-hb20-20260729185612996736.webp"
-  ],
-  "descricao": "O Hyundai HB20 1.0 12V Sense 2023 é um Hatch manual na cor prata, com motor flex e 54.875 km rodados. Vem com ar condicionado, bancos de couro, direção elétrica, travas elétricas, trio elétrico, volante com multi funções. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  },
  {
   "id": 438360,
