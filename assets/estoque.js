@@ -1,7 +1,7 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-07T23:45:48.096Z
+   Atualizado em: 2026-12-08T08:40:05.700Z
    Veículos: 30
    ============================================================ */
 window.CARS_SYNC = [
@@ -35,14 +35,14 @@ window.CARS_SYNC = [
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456843-chevrolet-corsa-20261207181640179002.webp",
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456843-chevrolet-corsa-20261207181640956588.webp",
    "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181641285963.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181641535431.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456843-chevrolet-corsa-20261207181641535431.webp",
    "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181641770581.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181642017053.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181642276591.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181642527486.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181642777477.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181643016319.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/456843-chevrolet-corsa-20261207181643339076.jpeg"
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456843-chevrolet-corsa-20261207181642017053.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456843-chevrolet-corsa-20261207181642276591.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456843-chevrolet-corsa-20261207181642527486.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456843-chevrolet-corsa-20261207181642777477.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456843-chevrolet-corsa-20261207181643016319.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/456843-chevrolet-corsa-20261207181643339076.webp"
   ],
   "descricao": "O Chevrolet Corsa 1.4 Mpfi Maxx 8V 2011 é um Hatch manual na cor cinza, com motor flex e 115.642 km rodados. Vem com ar condicionado, direção hidráulica, rádio, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  },
