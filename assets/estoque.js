@@ -1,10 +1,46 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-08T08:40:05.700Z
-   Veículos: 30
+   Atualizado em: 2026-12-13T01:30:16.231Z
+   Veículos: 31
    ============================================================ */
 window.CARS_SYNC = [
+ {
+  "id": 457574,
+  "name": "Volkswagen Saveiro 1.6 Cross CE 16V",
+  "brand": "volkswagen",
+  "brandLabel": "Volkswagen",
+  "year": 2015,
+  "yearLabel": "2014/2015",
+  "km": "127.524",
+  "kmNum": 127524,
+  "showKm": true,
+  "price": 67900,
+  "priceLabel": "",
+  "showPrice": true,
+  "body": "Picape",
+  "transmission": "Manual",
+  "fuel": "Flex",
+  "color": "Prata",
+  "doors": 2,
+  "optionals": [],
+  "destaque": false,
+  "aceitaTroca": true,
+  "fotos": [
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095120391620.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095121295165.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095121639668.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095121882238.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095122140976.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095122386422.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095122636415.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095122983484.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095123246812.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095123512000.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095123794309.webp"
+  ],
+  "descricao": "O Volkswagen Saveiro 1.6 Cross CE 16V 2015 é um Picape manual na cor prata, com motor flex e 127.524 km rodados. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
+ },
  {
   "id": 456843,
   "name": "Chevrolet Corsa 1.4 Mpfi Maxx 8V",
