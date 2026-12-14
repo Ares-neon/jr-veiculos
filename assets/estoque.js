@@ -1,46 +1,10 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-13T01:30:16.231Z
-   Veículos: 31
+   Atualizado em: 2026-12-14T23:22:10.212Z
+   Veículos: 26
    ============================================================ */
 window.CARS_SYNC = [
- {
-  "id": 457574,
-  "name": "Volkswagen Saveiro 1.6 Cross CE 16V",
-  "brand": "volkswagen",
-  "brandLabel": "Volkswagen",
-  "year": 2015,
-  "yearLabel": "2014/2015",
-  "km": "127.524",
-  "kmNum": 127524,
-  "showKm": true,
-  "price": 67900,
-  "priceLabel": "",
-  "showPrice": true,
-  "body": "Picape",
-  "transmission": "Manual",
-  "fuel": "Flex",
-  "color": "Prata",
-  "doors": 2,
-  "optionals": [],
-  "destaque": false,
-  "aceitaTroca": true,
-  "fotos": [
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095120391620.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095121295165.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095121639668.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095121882238.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095122140976.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095122386422.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095122636415.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095122983484.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095123246812.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095123512000.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457574-volkswagen-saveiro-20261212095123794309.webp"
-  ],
-  "descricao": "O Volkswagen Saveiro 1.6 Cross CE 16V 2015 é um Picape manual na cor prata, com motor flex e 127.524 km rodados. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
- },
  {
   "id": 456843,
   "name": "Chevrolet Corsa 1.4 Mpfi Maxx 8V",
@@ -251,47 +215,6 @@ window.CARS_SYNC = [
   "descricao": "O Nissan Kicks 1.6 16V Advance 2024 é um SUV automático na cor azul, com motor flex e 20.055 km rodados. Vem com ar condicionado, bancos de couro, direção hidráulica, kit multimídia, rodas de liga leve, start-stop e mais. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  },
  {
-  "id": 455124,
-  "name": "Toyota Etios 1.3 X 16V",
-  "brand": "toyota",
-  "brandLabel": "Toyota",
-  "year": 2021,
-  "yearLabel": "2020/2021",
-  "km": "66.653",
-  "kmNum": 66653,
-  "showKm": true,
-  "price": 69900,
-  "priceLabel": "",
-  "showPrice": true,
-  "body": "Hatch",
-  "transmission": "Automático",
-  "fuel": "Flex",
-  "color": "Vermelha",
-  "doors": 4,
-  "optionals": [
-   "Ar Condicionado",
-   "Direção Hidráulica",
-   "Travas Elétricas",
-   "Vidros Elétricos"
-  ],
-  "destaque": false,
-  "aceitaTroca": true,
-  "fotos": [
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/455124-toyota-etios-20261124174239441756.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/455124-toyota-etios-20261124174240160425.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/455124-toyota-etios-20261124174240486272.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/455124-toyota-etios-20261124174240722031.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/455124-toyota-etios-20261124174240968492.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/455124-toyota-etios-20261124174241226315.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/455124-toyota-etios-20261124174241479108.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/455124-toyota-etios-20261124174241720581.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/455124-toyota-etios-20261124174241953832.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/455124-toyota-etios-20261124174242183526.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/455124-toyota-etios-20261124174242426500.webp"
-  ],
-  "descricao": "O Toyota Etios 1.3 X 16V 2021 é um Hatch automático na cor vermelha, com motor flex e 66.653 km rodados. Vem com ar condicionado, direção hidráulica, travas elétricas, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
- },
- {
   "id": 454975,
   "name": "Renault Captur 1.6 16V SCE Life",
   "brand": "renault",
@@ -335,47 +258,6 @@ window.CARS_SYNC = [
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/454975-renault-captur-20261124110201959955.webp"
   ],
   "descricao": "O Renault Captur 1.6 16V SCE Life 2021 é um SUV automático na cor prata, com motor flex e 54.349 km rodados. Vem com ar condicionado, direção hidráulica, kit multimídia, rodas de liga leve, start-stop, travas elétricas e mais. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
- },
- {
-  "id": 454942,
-  "name": "Nissan March 1.6 S 16V",
-  "brand": "nissan",
-  "brandLabel": "Nissan",
-  "year": 2015,
-  "yearLabel": "2014/2015",
-  "km": "104.825",
-  "kmNum": 104825,
-  "showKm": true,
-  "price": 46900,
-  "priceLabel": "",
-  "showPrice": true,
-  "body": "Hatch",
-  "transmission": "Manual",
-  "fuel": "Flex",
-  "color": "Preta",
-  "doors": 4,
-  "optionals": [
-   "Ar Condicionado",
-   "Direção Hidráulica",
-   "Travas Elétricas",
-   "Vidros Elétricos"
-  ],
-  "destaque": false,
-  "aceitaTroca": true,
-  "fotos": [
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/454942-nissan-march-20261124101911798671.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/454942-nissan-march-20261124101912340193.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/454942-nissan-march-20261124101912577974.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/454942-nissan-march-20261124101912820743.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/454942-nissan-march-20261124101913072570.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/454942-nissan-march-20261124101913335335.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/454942-nissan-march-20261124101913564456.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/454942-nissan-march-20261124101913810681.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/454942-nissan-march-20261124101914048399.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/454942-nissan-march-20261124101914290473.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/454942-nissan-march-20261124101914525261.webp"
-  ],
-  "descricao": "O Nissan March 1.6 S 16V 2015 é um Hatch manual na cor preta, com motor flex e 104.825 km rodados. Vem com ar condicionado, direção hidráulica, travas elétricas, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  },
  {
   "id": 454932,
@@ -709,51 +591,6 @@ window.CARS_SYNC = [
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451155-mitsubishi-pajero-tr4-20261026113322162839.webp"
   ],
   "descricao": "O Mitsubishi Pajero TR4 2.0 4X2 16V 2008 é um SUV automático na cor preta, com motor gasolina e 155.969 km rodados. Vem com ar condicionado, direção hidráulica, kit multimídia, travas elétricas, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
- },
- {
-  "id": 450329,
-  "name": "Hyundai Creta 1.0 TGDI Comfort",
-  "brand": "hyundai",
-  "brandLabel": "Hyundai",
-  "year": 2022,
-  "yearLabel": "2022",
-  "km": "68.903",
-  "kmNum": 68903,
-  "showKm": true,
-  "price": 102900,
-  "priceLabel": "",
-  "showPrice": true,
-  "body": "SUV",
-  "transmission": "Automático",
-  "fuel": "Flex",
-  "color": "Cinza",
-  "doors": 4,
-  "optionals": [
-   "Ar Condicionado",
-   "Bancos De Couro",
-   "Direção Hidráulica",
-   "Kit Multimídia",
-   "Rodas De Liga Leve",
-   "Travas Elétricas",
-   "Vidros Elétricos",
-   "Volante Com Multi Funções"
-  ],
-  "destaque": false,
-  "aceitaTroca": true,
-  "fotos": [
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/450329-hyundai-creta-20261019170157192922.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/450329-hyundai-creta-20261019170158070766.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/450329-hyundai-creta-20261019170158428456.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/450329-hyundai-creta-20261019170158706540.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/450329-hyundai-creta-20261019170158967185.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/450329-hyundai-creta-20261019170159201271.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/450329-hyundai-creta-20261019170159449974.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/450329-hyundai-creta-20261019170159684309.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/450329-hyundai-creta-20261019170159922971.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/450329-hyundai-creta-20261019170200217276.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/450329-hyundai-creta-20261019170200465288.webp"
-  ],
-  "descricao": "O Hyundai Creta 1.0 TGDI Comfort 2022 é um SUV automático na cor cinza, com motor flex e 68.903 km rodados. Vem com ar condicionado, bancos de couro, direção hidráulica, kit multimídia, rodas de liga leve, travas elétricas e mais. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  },
  {
   "id": 449744,
@@ -1248,46 +1085,5 @@ window.CARS_SYNC = [
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/408846-bmw-r-1200-gs-adventure-triple-black-20260803175005943226.webp"
   ],
   "descricao": "O BMW R 1200 GS Adventure Triple Black 2018 é um Veículo na cor preta, com motor gasolina e 49.989 km rodados. Vem com abs. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
- },
- {
-  "id": 312131,
-  "name": "Hyundai Tucson 1.6 16V T-GDI GLS",
-  "brand": "hyundai",
-  "brandLabel": "Hyundai",
-  "year": 2022,
-  "yearLabel": "2021/2022",
-  "km": "60.584",
-  "kmNum": 60584,
-  "showKm": true,
-  "price": 112900,
-  "priceLabel": "CONSULTE",
-  "showPrice": true,
-  "body": "SUV",
-  "transmission": "Automático",
-  "fuel": "Gasolina",
-  "color": "Preta",
-  "doors": 4,
-  "optionals": [
-   "Ar Condicionado",
-   "Travas Elétricas",
-   "Vidros Elétricos"
-  ],
-  "destaque": false,
-  "aceitaTroca": true,
-  "fotos": [
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/312131-hyundai-tucson-20261030120717405323.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/312131-hyundai-tucson-20261030120718136972.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/312131-hyundai-tucson-20261030120718454278.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/312131-hyundai-tucson-20261030120718689748.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/312131-hyundai-tucson-20261030120718917379.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/312131-hyundai-tucson-20261030120719178086.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/312131-hyundai-tucson-20261030120719421928.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/312131-hyundai-tucson-20261030120719700185.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/312131-hyundai-tucson-20261030120719948454.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/312131-hyundai-tucson-20261030120720214033.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/312131-hyundai-tucson-20261030120720446536.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/312131-hyundai-tucson-20261030120720916537.webp"
-  ],
-  "descricao": "O Hyundai Tucson 1.6 16V T-GDI GLS 2022 é um SUV automático na cor preta, com motor gasolina e 60.584 km rodados. Vem com ar condicionado, travas elétricas, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  }
 ];
