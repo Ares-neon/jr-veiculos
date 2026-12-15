@@ -1,10 +1,44 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-15T13:24:27.600Z
-   Veículos: 25
+   Atualizado em: 2026-12-15T16:53:34.415Z
+   Veículos: 26
    ============================================================ */
 window.CARS_SYNC = [
+ {
+  "id": 457799,
+  "name": "Hyundai Tucson 2.0 Mpfi GLS 16V 143CV 2WD",
+  "brand": "hyundai",
+  "brandLabel": "Hyundai",
+  "year": 2012,
+  "yearLabel": "2011/2012",
+  "km": "135.784",
+  "kmNum": 135784,
+  "showKm": true,
+  "price": 49900,
+  "priceLabel": "",
+  "showPrice": true,
+  "body": "SUV",
+  "transmission": "Automático",
+  "fuel": "Flex",
+  "color": "Preta",
+  "doors": 4,
+  "optionals": [],
+  "destaque": false,
+  "aceitaTroca": true,
+  "fotos": [
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457799-hyundai-tucson-20261215115958977022.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457799-hyundai-tucson-20261215115959898467.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457799-hyundai-tucson-20261215120000147854.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457799-hyundai-tucson-20261215120000415556.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457799-hyundai-tucson-20261215120000667681.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457799-hyundai-tucson-20261215120000913058.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457799-hyundai-tucson-20261215120001175106.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457799-hyundai-tucson-20261215120001952441.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457799-hyundai-tucson-20261215120002291588.webp"
+  ],
+  "descricao": "O Hyundai Tucson 2.0 Mpfi GLS 16V 143CV 2WD 2012 é um SUV automático na cor preta, com motor flex e 135.784 km rodados. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
+ },
  {
   "id": 456843,
   "name": "Chevrolet Corsa 1.4 Mpfi Maxx 8V",
