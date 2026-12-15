@@ -1,8 +1,8 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-14T23:22:10.212Z
-   Veículos: 26
+   Atualizado em: 2026-12-15T13:24:27.600Z
+   Veículos: 25
    ============================================================ */
 window.CARS_SYNC = [
  {
@@ -840,50 +840,6 @@ window.CARS_SYNC = [
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/447569-hyundai-hb20-20260929143754302100.webp"
   ],
   "descricao": "O Hyundai HB20 1.0 12V Sense 2024 é um Hatch manual na cor prata, com motor flex e 67.260 km rodados. Vem com ar condicionado, direção hidráulica, kit multimídia, travas elétricas, vidros elétricos, volante com multi funções. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
- },
- {
-  "id": 441337,
-  "name": "Hyundai Creta 1.6 16V Action",
-  "brand": "hyundai",
-  "brandLabel": "Hyundai",
-  "year": 2024,
-  "yearLabel": "2023/2024",
-  "km": "38.594",
-  "kmNum": 38594,
-  "showKm": true,
-  "price": 99900,
-  "priceLabel": "",
-  "showPrice": true,
-  "body": "SUV",
-  "transmission": "Automático",
-  "fuel": "Flex",
-  "color": "Preta",
-  "doors": 4,
-  "optionals": [
-   "Ar Condicionado",
-   "Bancos De Couro",
-   "Direção Hidráulica",
-   "Rodas De Liga Leve",
-   "Travas Elétricas",
-   "Vidros Elétricos",
-   "Volante Com Multi Funções"
-  ],
-  "destaque": false,
-  "aceitaTroca": true,
-  "fotos": [
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/441337-hyundai-creta-20260814162329936677.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/441337-hyundai-creta-20260814162330674472.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/441337-hyundai-creta-20260814162331452390.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/441337-hyundai-creta-20260814162331721859.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/441337-hyundai-creta-20260814162331961464.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/441337-hyundai-creta-20260814162332209888.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/441337-hyundai-creta-20260814162332506447.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/441337-hyundai-creta-20260814162332829614.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/441337-hyundai-creta-20260814162333066150.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/441337-hyundai-creta-20260814162333302780.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/441337-hyundai-creta-20260814162333527347.webp"
-  ],
-  "descricao": "O Hyundai Creta 1.6 16V Action 2024 é um SUV automático na cor preta, com motor flex e 38.594 km rodados. Vem com ar condicionado, bancos de couro, direção hidráulica, rodas de liga leve, travas elétricas, vidros elétricos e mais. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  },
  {
   "id": 441186,
