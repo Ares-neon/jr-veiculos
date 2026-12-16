@@ -1,10 +1,46 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-15T16:53:34.415Z
-   Veículos: 26
+   Atualizado em: 2026-12-16T07:58:51.347Z
+   Veículos: 27
    ============================================================ */
 window.CARS_SYNC = [
+ {
+  "id": 457902,
+  "name": "Volkswagen GOL 1.0 MI Trendline 8V",
+  "brand": "volkswagen",
+  "brandLabel": "Volkswagen",
+  "year": 2015,
+  "yearLabel": "2014/2015",
+  "km": "92.962",
+  "kmNum": 92962,
+  "showKm": true,
+  "price": 44900,
+  "priceLabel": "",
+  "showPrice": true,
+  "body": "Hatch",
+  "transmission": "Manual",
+  "fuel": "Flex",
+  "color": "Cinza",
+  "doors": 4,
+  "optionals": [],
+  "destaque": false,
+  "aceitaTroca": true,
+  "fotos": [
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172103310132.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172104087531.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172104336294.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172104584033.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172104819211.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172105067217.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172105308839.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172105582831.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172105830856.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172106083189.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172106421238.webp"
+  ],
+  "descricao": "O Volkswagen GOL 1.0 MI Trendline 8V 2015 é um Hatch manual na cor cinza, com motor flex e 92.962 km rodados. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
+ },
  {
   "id": 457799,
   "name": "Hyundai Tucson 2.0 Mpfi GLS 16V 143CV 2WD",
