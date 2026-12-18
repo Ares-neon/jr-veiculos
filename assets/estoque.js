@@ -1,7 +1,7 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-18T19:01:53.231Z
+   Atualizado em: 2026-12-18T22:41:51.210Z
    Veículos: 28
    ============================================================ */
 window.CARS_SYNC = [
@@ -31,14 +31,14 @@ window.CARS_SYNC = [
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458327-nissan-sentra-20261218151515953846.webp",
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458327-nissan-sentra-20261218151516191591.webp",
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458327-nissan-sentra-20261218151516449328.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/458327-nissan-sentra-20261218151516694402.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/458327-nissan-sentra-20261218151516950204.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/458327-nissan-sentra-20261218151517188989.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/458327-nissan-sentra-20261218151517450513.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/458327-nissan-sentra-20261218151517740660.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/458327-nissan-sentra-20261218151517982620.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/458327-nissan-sentra-20261218151518220786.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/458327-nissan-sentra-20261218151518459995.jpeg"
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458327-nissan-sentra-20261218151516694402.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458327-nissan-sentra-20261218151516950204.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458327-nissan-sentra-20261218151517188989.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458327-nissan-sentra-20261218151517450513.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458327-nissan-sentra-20261218151517740660.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458327-nissan-sentra-20261218151517982620.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458327-nissan-sentra-20261218151518220786.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458327-nissan-sentra-20261218151518459995.webp"
   ],
   "descricao": "O Nissan Sentra 2.0 SL 16V 2016 é um Sedan automático na cor prata, com motor flex e 92.739 km rodados. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  },
