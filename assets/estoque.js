@@ -1,10 +1,47 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-16T07:58:51.347Z
-   Veículos: 27
+   Atualizado em: 2026-12-18T19:01:53.231Z
+   Veículos: 28
    ============================================================ */
 window.CARS_SYNC = [
+ {
+  "id": 458327,
+  "name": "Nissan Sentra 2.0 SL 16V",
+  "brand": "nissan",
+  "brandLabel": "Nissan",
+  "year": 2016,
+  "yearLabel": "2015/2016",
+  "km": "92.739",
+  "kmNum": 92739,
+  "showKm": true,
+  "price": 65900,
+  "priceLabel": "",
+  "showPrice": true,
+  "body": "Sedan",
+  "transmission": "Automático",
+  "fuel": "Flex",
+  "color": "Prata",
+  "doors": 4,
+  "optionals": [],
+  "destaque": false,
+  "aceitaTroca": true,
+  "fotos": [
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458327-nissan-sentra-20261218151515423097.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458327-nissan-sentra-20261218151515953846.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458327-nissan-sentra-20261218151516191591.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458327-nissan-sentra-20261218151516449328.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/458327-nissan-sentra-20261218151516694402.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/458327-nissan-sentra-20261218151516950204.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/458327-nissan-sentra-20261218151517188989.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/458327-nissan-sentra-20261218151517450513.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/458327-nissan-sentra-20261218151517740660.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/458327-nissan-sentra-20261218151517982620.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/458327-nissan-sentra-20261218151518220786.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/458327-nissan-sentra-20261218151518459995.jpeg"
+  ],
+  "descricao": "O Nissan Sentra 2.0 SL 16V 2016 é um Sedan automático na cor prata, com motor flex e 92.739 km rodados. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
+ },
  {
   "id": 457902,
   "name": "Volkswagen GOL 1.0 MI Trendline 8V",
