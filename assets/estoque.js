@@ -1,10 +1,44 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-18T22:41:51.210Z
-   Veículos: 28
+   Atualizado em: 2026-12-19T17:35:25.563Z
+   Veículos: 29
    ============================================================ */
 window.CARS_SYNC = [
+ {
+  "id": 458409,
+  "name": "Honda HR-V 1.8 16V LX",
+  "brand": "honda",
+  "brandLabel": "Honda",
+  "year": 2018,
+  "yearLabel": "2018",
+  "km": "99.938",
+  "kmNum": 99938,
+  "showKm": true,
+  "price": 89900,
+  "priceLabel": "",
+  "showPrice": true,
+  "body": "SUV",
+  "transmission": "Automático",
+  "fuel": "Flex",
+  "color": "Branca",
+  "doors": 4,
+  "optionals": [],
+  "destaque": false,
+  "aceitaTroca": true,
+  "fotos": [
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458409-honda-hr-v-20261219111408543088.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458409-honda-hr-v-20261219111409281825.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458409-honda-hr-v-20261219111409701967.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458409-honda-hr-v-20261219111409948974.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458409-honda-hr-v-20261219111410212435.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458409-honda-hr-v-20261219111410454081.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458409-honda-hr-v-20261219111410692911.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458409-honda-hr-v-20261219111410928993.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458409-honda-hr-v-20261219111411171462.webp"
+  ],
+  "descricao": "O Honda HR-V 1.8 16V LX 2018 é um SUV automático na cor branca, com motor flex e 99.938 km rodados. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
+ },
  {
   "id": 458327,
   "name": "Nissan Sentra 2.0 SL 16V",
