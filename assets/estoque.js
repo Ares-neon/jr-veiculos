@@ -1,10 +1,48 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-19T17:35:25.563Z
-   Veículos: 29
+   Atualizado em: 2026-12-21T17:09:11.727Z
+   Veículos: 26
    ============================================================ */
 window.CARS_SYNC = [
+ {
+  "id": 458490,
+  "name": "Kia Sorento 3.5 V6 EX 7L",
+  "brand": "kia",
+  "brandLabel": "Kia",
+  "year": 2013,
+  "yearLabel": "2012/2013",
+  "km": "149.661",
+  "kmNum": 149661,
+  "showKm": true,
+  "price": 69900,
+  "priceLabel": "",
+  "showPrice": true,
+  "body": "SUV",
+  "transmission": "Automático",
+  "fuel": "Gasolina",
+  "color": "Branca",
+  "doors": 4,
+  "optionals": [],
+  "destaque": false,
+  "aceitaTroca": true,
+  "fotos": [
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458490-kia-sorento-20261221094339562511.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458490-kia-sorento-20261221094340126450.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458490-kia-sorento-20261221094340638056.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458490-kia-sorento-20261221094340883570.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458490-kia-sorento-20261221094341125848.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458490-kia-sorento-20261221094341417415.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458490-kia-sorento-20261221094341667822.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458490-kia-sorento-20261221094341947522.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458490-kia-sorento-20261221094342315964.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458490-kia-sorento-20261221094342626969.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458490-kia-sorento-20261221094342898766.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458490-kia-sorento-20261221094343142222.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458490-kia-sorento-20261221094343387170.webp"
+  ],
+  "descricao": "O Kia Sorento 3.5 V6 EX 7L 2013 é um SUV automático na cor branca, com motor gasolina e 149.661 km rodados. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
+ },
  {
   "id": 458409,
   "name": "Honda HR-V 1.8 16V LX",
@@ -75,42 +113,6 @@ window.CARS_SYNC = [
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458327-nissan-sentra-20261218151518459995.webp"
   ],
   "descricao": "O Nissan Sentra 2.0 SL 16V 2016 é um Sedan automático na cor prata, com motor flex e 92.739 km rodados. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
- },
- {
-  "id": 457902,
-  "name": "Volkswagen GOL 1.0 MI Trendline 8V",
-  "brand": "volkswagen",
-  "brandLabel": "Volkswagen",
-  "year": 2015,
-  "yearLabel": "2014/2015",
-  "km": "92.962",
-  "kmNum": 92962,
-  "showKm": true,
-  "price": 44900,
-  "priceLabel": "",
-  "showPrice": true,
-  "body": "Hatch",
-  "transmission": "Manual",
-  "fuel": "Flex",
-  "color": "Cinza",
-  "doors": 4,
-  "optionals": [],
-  "destaque": false,
-  "aceitaTroca": true,
-  "fotos": [
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172103310132.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172104087531.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172104336294.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172104584033.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172104819211.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172105067217.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172105308839.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172105582831.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172105830856.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172106083189.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/457902-volkswagen-gol-20261215172106421238.webp"
-  ],
-  "descricao": "O Volkswagen GOL 1.0 MI Trendline 8V 2015 é um Hatch manual na cor cinza, com motor flex e 92.962 km rodados. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  },
  {
   "id": 457799,
@@ -650,48 +652,6 @@ window.CARS_SYNC = [
   "descricao": "O Honda City 1.5 I-Vtec EXL 2026 é um Sedan automático na cor preta, com motor flex e 23.493 km rodados. Vem com ar condicionado, bancos de couro, direção hidráulica, kit multimídia, rodas de liga leve, start-stop e mais. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  },
  {
-  "id": 451162,
-  "name": "Fiat Fiorino 1.4 MPI Furgão Endurance 8V",
-  "brand": "fiat",
-  "brandLabel": "Fiat",
-  "year": 2021,
-  "yearLabel": "2021",
-  "km": "49.076",
-  "kmNum": 49076,
-  "showKm": true,
-  "price": 79900,
-  "priceLabel": "",
-  "showPrice": true,
-  "body": "Utilitário",
-  "transmission": "Manual",
-  "fuel": "Flex",
-  "color": "Branca",
-  "doors": 2,
-  "optionals": [
-   "Ar Condicionado",
-   "Direção Hidráulica",
-   "Travas Elétricas",
-   "Vidros Elétricos"
-  ],
-  "destaque": false,
-  "aceitaTroca": true,
-  "fotos": [
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451162-fiat-fiorino-20261026120216834982.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451162-fiat-fiorino-20261026120217611939.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/451162-fiat-fiorino-20261026120217974918.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451162-fiat-fiorino-20261026120218239351.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451162-fiat-fiorino-20261026120218814864.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451162-fiat-fiorino-20261026120219059285.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451162-fiat-fiorino-20261026120219320186.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451162-fiat-fiorino-20261026120219574208.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451162-fiat-fiorino-20261026120219837795.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451162-fiat-fiorino-20261026120220100425.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451162-fiat-fiorino-20261026120220349103.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/451162-fiat-fiorino-20261026120220621008.webp"
-  ],
-  "descricao": "O Fiat Fiorino 1.4 MPI Furgão Endurance 8V 2021 é um Utilitário manual na cor branca, com motor flex e 49.076 km rodados. Vem com ar condicionado, direção hidráulica, travas elétricas, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
- },
- {
   "id": 451155,
   "name": "Mitsubishi Pajero TR4 2.0 4X2 16V",
   "brand": "mitsubishi",
@@ -862,46 +822,6 @@ window.CARS_SYNC = [
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/449008-hyundai-hb20s-20261008111705952650.webp"
   ],
   "descricao": "O Hyundai HB20S 1.0 12V Comfort 2026 é um Sedan manual na cor prata, com motor flex e 40.265 km rodados. Vem com ar condicionado, bancos de couro, direção hidráulica, kit multimídia, travas elétricas, vidros elétricos e mais. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
- },
- {
-  "id": 448920,
-  "name": "Fiat Mobi 1.0 EVO Like.",
-  "brand": "fiat",
-  "brandLabel": "Fiat",
-  "year": 2025,
-  "yearLabel": "2025",
-  "km": "41.556",
-  "kmNum": 41556,
-  "showKm": true,
-  "price": 59900,
-  "priceLabel": "",
-  "showPrice": true,
-  "body": "Hatch",
-  "transmission": "Manual",
-  "fuel": "Flex",
-  "color": "Branca",
-  "doors": 4,
-  "optionals": [
-   "Ar Condicionado",
-   "Direção Hidráulica",
-   "Travas Elétricas",
-   "Vidros Elétricos"
-  ],
-  "destaque": false,
-  "aceitaTroca": true,
-  "fotos": [
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448920-fiat-mobi-20261007172327654163.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448920-fiat-mobi-20261007172328409470.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448920-fiat-mobi-20261007172328754332.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448920-fiat-mobi-20261007172329012963.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448920-fiat-mobi-20261007172329267632.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448920-fiat-mobi-20261007172329554744.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448920-fiat-mobi-20261007172329812046.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448920-fiat-mobi-20261007172330122250.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448920-fiat-mobi-20261007172330362748.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/448920-fiat-mobi-20261007172330608280.webp"
-  ],
-  "descricao": "O Fiat Mobi 1.0 EVO Like. 2025 é um Hatch manual na cor branca, com motor flex e 41.556 km rodados. Vem com ar condicionado, direção hidráulica, travas elétricas, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  },
  {
   "id": 448354,
@@ -1105,47 +1025,6 @@ window.CARS_SYNC = [
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/439513-fiat-cronos-20260803182842346430.webp"
   ],
   "descricao": "O Fiat Cronos 1.0 Firefly Drive 2025 é um Sedan manual na cor preta, com motor flex e 54.664 km rodados. Vem com ar condicionado, direção hidráulica, kit multimídia, travas elétricas, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
- },
- {
-  "id": 438360,
-  "name": "Renault Kwid 1.0 12V SCE ZEN",
-  "brand": "renault",
-  "brandLabel": "Renault",
-  "year": 2026,
-  "yearLabel": "2025/2026",
-  "km": "26.315",
-  "kmNum": 26315,
-  "showKm": true,
-  "price": 59900,
-  "priceLabel": "",
-  "showPrice": true,
-  "body": "Hatch",
-  "transmission": "Manual",
-  "fuel": "Flex",
-  "color": "Branca",
-  "doors": 4,
-  "optionals": [
-   "Ar Condicionado",
-   "Direção Elétrica",
-   "Travas Elétricas",
-   "Vidros Elétricos"
-  ],
-  "destaque": false,
-  "aceitaTroca": true,
-  "fotos": [
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438360-renault-kwid-20260725123055667356.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438360-renault-kwid-20260725123056509611.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438360-renault-kwid-20260725123056742694.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438360-renault-kwid-20260725123056994711.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438360-renault-kwid-20260725123057293347.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438360-renault-kwid-20260725123057525447.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438360-renault-kwid-20260725123057766871.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438360-renault-kwid-20260725123058012231.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438360-renault-kwid-20260725123058273889.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438360-renault-kwid-20260725123058506087.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/438360-renault-kwid-20260725123058758402.webp"
-  ],
-  "descricao": "O Renault Kwid 1.0 12V SCE ZEN 2026 é um Hatch manual na cor branca, com motor flex e 26.315 km rodados. Vem com ar condicionado, direção elétrica, travas elétricas, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  },
  {
   "id": 408846,
