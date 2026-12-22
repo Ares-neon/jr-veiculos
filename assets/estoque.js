@@ -1,10 +1,46 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-21T17:09:11.727Z
-   Veículos: 26
+   Atualizado em: 2026-12-22T19:10:50.424Z
+   Veículos: 27
    ============================================================ */
 window.CARS_SYNC = [
+ {
+  "id": 458633,
+  "name": "Volkswagen FOX 1.0 MPI Bluemotion 12V",
+  "brand": "volkswagen",
+  "brandLabel": "Volkswagen",
+  "year": 2014,
+  "yearLabel": "2014",
+  "km": "92.578",
+  "kmNum": 92578,
+  "showKm": true,
+  "price": 45900,
+  "priceLabel": "",
+  "showPrice": true,
+  "body": "Hatch",
+  "transmission": "Manual",
+  "fuel": "Flex",
+  "color": "Branca",
+  "doors": 4,
+  "optionals": [],
+  "destaque": false,
+  "aceitaTroca": true,
+  "fotos": [
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100012067047.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100012955581.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/458633-volkswagen-fox-20261222100013286283.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100013517691.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100013764197.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100014039295.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100014288753.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100014537934.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100014893249.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100015130888.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100015376485.webp"
+  ],
+  "descricao": "O Volkswagen FOX 1.0 MPI Bluemotion 12V 2014 é um Hatch manual na cor branca, com motor flex e 92.578 km rodados. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
+ },
  {
   "id": 458490,
   "name": "Kia Sorento 3.5 V6 EX 7L",
