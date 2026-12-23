@@ -1,10 +1,46 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-22T19:10:50.424Z
-   Veículos: 27
+   Atualizado em: 2026-12-23T19:21:44.382Z
+   Veículos: 28
    ============================================================ */
 window.CARS_SYNC = [
+ {
+  "id": 458910,
+  "name": "Volkswagen GOL 1.0 MI 8V",
+  "brand": "volkswagen",
+  "brandLabel": "Volkswagen",
+  "year": 2012,
+  "yearLabel": "2011/2012",
+  "km": "125.000",
+  "kmNum": 125000,
+  "showKm": true,
+  "price": 33900,
+  "priceLabel": "",
+  "showPrice": true,
+  "body": "Hatch",
+  "transmission": "Manual",
+  "fuel": "Flex",
+  "color": "Prata",
+  "doors": 4,
+  "optionals": [],
+  "destaque": false,
+  "aceitaTroca": true,
+  "fotos": [
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458910-volkswagen-gol-20261223145050122710.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458910-volkswagen-gol-20261223145050862962.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458910-volkswagen-gol-20261223145051210917.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/458910-volkswagen-gol-20261223145051442401.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/458910-volkswagen-gol-20261223145051689186.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/458910-volkswagen-gol-20261223145051934270.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/458910-volkswagen-gol-20261223145052173309.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/458910-volkswagen-gol-20261223145052416327.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/458910-volkswagen-gol-20261223145052658853.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/458910-volkswagen-gol-20261223145052924879.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/458910-volkswagen-gol-20261223145053167204.jpeg"
+  ],
+  "descricao": "O Volkswagen GOL 1.0 MI 8V 2012 é um Hatch manual na cor prata, com motor flex e 125.000 km rodados. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
+ },
  {
   "id": 458633,
   "name": "Volkswagen FOX 1.0 MPI Bluemotion 12V",
