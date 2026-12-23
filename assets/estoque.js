@@ -1,7 +1,7 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-23T19:21:44.382Z
+   Atualizado em: 2026-12-23T23:47:14.633Z
    Veículos: 28
    ============================================================ */
 window.CARS_SYNC = [
@@ -30,14 +30,14 @@ window.CARS_SYNC = [
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458910-volkswagen-gol-20261223145050122710.webp",
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458910-volkswagen-gol-20261223145050862962.webp",
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458910-volkswagen-gol-20261223145051210917.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/458910-volkswagen-gol-20261223145051442401.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/458910-volkswagen-gol-20261223145051689186.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/458910-volkswagen-gol-20261223145051934270.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458910-volkswagen-gol-20261223145051442401.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458910-volkswagen-gol-20261223145051689186.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458910-volkswagen-gol-20261223145051934270.webp",
    "https://media.integradordeanuncios.com.br/media/fotos/261/458910-volkswagen-gol-20261223145052173309.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/458910-volkswagen-gol-20261223145052416327.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/458910-volkswagen-gol-20261223145052658853.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/458910-volkswagen-gol-20261223145052924879.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/458910-volkswagen-gol-20261223145053167204.jpeg"
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458910-volkswagen-gol-20261223145052416327.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458910-volkswagen-gol-20261223145052658853.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458910-volkswagen-gol-20261223145052924879.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458910-volkswagen-gol-20261223145053167204.webp"
   ],
   "descricao": "O Volkswagen GOL 1.0 MI 8V 2012 é um Hatch manual na cor prata, com motor flex e 125.000 km rodados. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  },
