@@ -1,7 +1,7 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-23T23:47:14.633Z
+   Atualizado em: 2026-12-27T20:11:24.482Z
    Veículos: 28
    ============================================================ */
 window.CARS_SYNC = [
@@ -945,7 +945,7 @@ window.CARS_SYNC = [
   "km": "67.260",
   "kmNum": 67260,
   "showKm": true,
-  "price": 65900,
+  "price": 67992,
   "priceLabel": "",
   "showPrice": true,
   "body": "Hatch",
