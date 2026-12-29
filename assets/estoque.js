@@ -1,10 +1,51 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-27T20:11:24.482Z
-   Veículos: 28
+   Atualizado em: 2026-12-29T00:40:47.198Z
+   Veículos: 29
    ============================================================ */
 window.CARS_SYNC = [
+ {
+  "id": 459122,
+  "name": "Fiat Siena 1.0 MPI EL 8V",
+  "brand": "fiat",
+  "brandLabel": "Fiat",
+  "year": 2012,
+  "yearLabel": "2011/2012",
+  "km": "195.000",
+  "kmNum": 195000,
+  "showKm": true,
+  "price": 36900,
+  "priceLabel": "",
+  "showPrice": true,
+  "body": "Sedan",
+  "transmission": "Manual",
+  "fuel": "Flex",
+  "color": "Cinza",
+  "doors": 4,
+  "optionals": [
+   "Ar Condicionado",
+   "Direção Hidráulica",
+   "Travas Elétricas",
+   "Vidros Elétricos"
+  ],
+  "destaque": false,
+  "aceitaTroca": true,
+  "fotos": [
+   "https://media.integradordeanuncios.com.br/media/fotos/261/459122-fiat-siena-20261228180840496747.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459122-fiat-siena-20261228180841763343.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459122-fiat-siena-20261228180842110559.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459122-fiat-siena-20261228180842366921.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/459122-fiat-siena-20261228180842616301.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459122-fiat-siena-20261228180842860278.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459122-fiat-siena-20261228180843134752.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459122-fiat-siena-20261228180843381714.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459122-fiat-siena-20261228180843621974.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459122-fiat-siena-20261228180843864546.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459122-fiat-siena-20261228180844099749.webp"
+  ],
+  "descricao": "O Fiat Siena 1.0 MPI EL 8V 2012 é um Sedan manual na cor cinza, com motor flex e 195.000 km rodados. Vem com ar condicionado, direção hidráulica, travas elétricas, vidros elétricos. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
+ },
  {
   "id": 458910,
   "name": "Volkswagen GOL 1.0 MI 8V",
