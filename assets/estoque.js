@@ -1,10 +1,45 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-29T00:40:47.198Z
+   Atualizado em: 2026-12-29T22:09:21.147Z
    Veículos: 29
    ============================================================ */
 window.CARS_SYNC = [
+ {
+  "id": 459176,
+  "name": "Yamaha Fazer YS 150 SED",
+  "brand": "yamaha",
+  "brandLabel": "Yamaha",
+  "year": 2022,
+  "yearLabel": "2022",
+  "km": "28.000",
+  "kmNum": 28000,
+  "showKm": true,
+  "price": 14500,
+  "priceLabel": "",
+  "showPrice": true,
+  "body": "Veículo",
+  "transmission": "",
+  "fuel": "Flex",
+  "color": "Preta",
+  "doors": null,
+  "optionals": [],
+  "destaque": false,
+  "aceitaTroca": true,
+  "fotos": [
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459176-yamaha-fazer-ys-150-sed-20261229133937331069.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459176-yamaha-fazer-ys-150-sed-20261229133938316811.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459176-yamaha-fazer-ys-150-sed-20261229133938701969.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459176-yamaha-fazer-ys-150-sed-20261229133939010170.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459176-yamaha-fazer-ys-150-sed-20261229133939401868.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459176-yamaha-fazer-ys-150-sed-20261229133939645118.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459176-yamaha-fazer-ys-150-sed-20261229133939893675.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459176-yamaha-fazer-ys-150-sed-20261229133940145618.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459176-yamaha-fazer-ys-150-sed-20261229133940390696.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459176-yamaha-fazer-ys-150-sed-20261229133940646783.webp"
+  ],
+  "descricao": "O Yamaha Fazer YS 150 SED 2022 é um Veículo na cor preta, com motor flex e 28.000 km rodados. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
+ },
  {
   "id": 459122,
   "name": "Fiat Siena 1.0 MPI EL 8V",
@@ -81,42 +116,6 @@ window.CARS_SYNC = [
    "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458910-volkswagen-gol-20261223145053167204.webp"
   ],
   "descricao": "O Volkswagen GOL 1.0 MI 8V 2012 é um Hatch manual na cor prata, com motor flex e 125.000 km rodados. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
- },
- {
-  "id": 458633,
-  "name": "Volkswagen FOX 1.0 MPI Bluemotion 12V",
-  "brand": "volkswagen",
-  "brandLabel": "Volkswagen",
-  "year": 2014,
-  "yearLabel": "2014",
-  "km": "92.578",
-  "kmNum": 92578,
-  "showKm": true,
-  "price": 45900,
-  "priceLabel": "",
-  "showPrice": true,
-  "body": "Hatch",
-  "transmission": "Manual",
-  "fuel": "Flex",
-  "color": "Branca",
-  "doors": 4,
-  "optionals": [],
-  "destaque": false,
-  "aceitaTroca": true,
-  "fotos": [
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100012067047.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100012955581.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos/261/458633-volkswagen-fox-20261222100013286283.jpeg",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100013517691.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100013764197.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100014039295.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100014288753.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100014537934.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100014893249.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100015130888.webp",
-   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/458633-volkswagen-fox-20261222100015376485.webp"
-  ],
-  "descricao": "O Volkswagen FOX 1.0 MPI Bluemotion 12V 2014 é um Hatch manual na cor branca, com motor flex e 92.578 km rodados. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
  },
  {
   "id": 458490,
