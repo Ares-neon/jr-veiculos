@@ -1,10 +1,54 @@
 /* ============================================================
    ARQUIVO GERADO AUTOMATICAMENTE — NÃO EDITE À MÃO
    Fonte: painel Loja Conectada (loja 261)
-   Atualizado em: 2026-12-29T22:09:21.147Z
-   Veículos: 29
+   Atualizado em: 2026-12-30T17:37:37.073Z
+   Veículos: 30
    ============================================================ */
 window.CARS_SYNC = [
+ {
+  "id": 459223,
+  "name": "Hyundai HB20 1.0 12V Comfort",
+  "brand": "hyundai",
+  "brandLabel": "Hyundai",
+  "year": 2026,
+  "yearLabel": "2025/2026",
+  "km": "39.000",
+  "kmNum": 39000,
+  "showKm": true,
+  "price": 79900,
+  "priceLabel": "",
+  "showPrice": true,
+  "body": "Hatch",
+  "transmission": "Manual",
+  "fuel": "Flex",
+  "color": "Prata",
+  "doors": 4,
+  "optionals": [
+   "Ar Condicionado",
+   "Direção Elétrica",
+   "Travas Elétricas",
+   "Vidros Elétricos",
+   "Volante Com Multi Funções"
+  ],
+  "destaque": false,
+  "aceitaTroca": true,
+  "fotos": [
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459223-hyundai-hb20-20261230105941932305.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459223-hyundai-hb20-20261230105942722843.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos/261/459223-hyundai-hb20-20261230105943060259.jpeg",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459223-hyundai-hb20-20261230105943315966.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459223-hyundai-hb20-20261230105943566010.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459223-hyundai-hb20-20261230105943839993.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459223-hyundai-hb20-20261230105944091502.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459223-hyundai-hb20-20261230105944363299.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459223-hyundai-hb20-20261230105944614337.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459223-hyundai-hb20-20261230105944886856.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459223-hyundai-hb20-20261230105945137860.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459223-hyundai-hb20-20261230105945393451.webp",
+   "https://media.integradordeanuncios.com.br/media/fotos-webp/261/459223-hyundai-hb20-20261230105945645653.webp"
+  ],
+  "descricao": "O Hyundai HB20 1.0 12V Comfort 2026 é um Hatch manual na cor prata, com motor flex e 39.000 km rodados. Vem com ar condicionado, direção elétrica, travas elétricas, vidros elétricos, volante com multi funções. Veículo periciado, com procedência garantida e pronto para transferência. Aceitamos seu usado na troca e temos ótimas condições de financiamento. Agende seu test drive com a equipe da JR Veículos, em Santos — SP."
+ },
  {
   "id": 459176,
   "name": "Yamaha Fazer YS 150 SED",
